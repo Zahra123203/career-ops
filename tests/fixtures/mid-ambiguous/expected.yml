@@ -1,0 +1,19 @@
+# Golden eval fixture — expected outcome for mid-ambiguous
+# Fictional JD (Driftwell Analytics, hybrid Architect/Forward-Deployed role)
+# vs a fictional candidate (Priya Chandrasekaran) who is strong on the
+# Architect half but has a real gap on hands-on prototype ownership. This is
+# the deliberately borderline fixture: expected Global sits just under the
+# 4.0 apply threshold (see templates/scores.yml), so small scoring
+# variance could flip APPLY/SKIP -- that's the point of this fixture.
+
+archetype: "AI Solutions Architect / AI Forward Deployed Engineer"
+
+dimensions:
+  match: 4.0
+  north_star: 3.5
+  comp: 4.0
+  culture: 4.5
+  logistics: 3.5
+
+expected_global: 3.9
+tolerance: 0.5

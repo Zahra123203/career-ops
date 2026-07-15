@@ -1,0 +1,22 @@
+# Golden eval fixture — expected outcome for senior-fit
+# Fictional JD (Novaquant Labs) + fictional candidate (Alex Rivera): strong,
+# near-direct match on platform/observability/evals experience and seniority.
+#
+# archetype: expected archetype label (see modes/_profile.template.md), used
+#   by --live mode. Offline mode only checks it's a non-empty string.
+# dimensions: expected per-dimension scores (1-5), fed to compute-score.mjs.
+# expected_global: expected weighted Global from those dimensions.
+# tolerance: +/- band around expected_global that a computed/live score must
+#   fall within to pass (per task brief: score band +/-0.5).
+
+archetype: "AI Platform / LLMOps Engineer"
+
+dimensions:
+  match: 4.8
+  north_star: 4.5
+  comp: 4.5
+  culture: 4.5
+  logistics: 4.5
+
+expected_global: 4.6
+tolerance: 0.5

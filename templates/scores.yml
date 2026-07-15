@@ -1,0 +1,33 @@
+# Career-Ops — Scoring Rubric (machine-readable)
+# Source of truth for dimension keys/weights: modes/_shared.md, section
+# "Scoring System". If that table ever changes, update this file to match --
+# they must stay identical (same keys, same weights, same threshold).
+#
+# Global = weighted average of the dimensions below, rounded to one decimal
+# (format X.X/5). Red flags are a separate negative adjustment applied AFTER
+# the weighted average -- not a weighted dimension, so it has no entry here.
+#
+# apply_threshold: Global >= this value -> APPLY, else -> SKIP.
+
+apply_threshold: 4.0
+
+dimensions:
+  - key: match
+    label: Match con CV
+    weight: 0.35
+
+  - key: north_star
+    label: North Star alignment
+    weight: 0.15
+
+  - key: comp
+    label: Comp
+    weight: 0.20
+
+  - key: culture
+    label: Cultural signals
+    weight: 0.15
+
+  - key: logistics
+    label: Logistics
+    weight: 0.15

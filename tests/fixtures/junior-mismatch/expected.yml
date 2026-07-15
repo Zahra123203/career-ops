@@ -1,0 +1,17 @@
+# Golden eval fixture — expected outcome for junior-mismatch
+# Fictional JD (Glacierpoint Systems, Principal/10+yrs, on-site only) vs a
+# fictional junior candidate (Sam Okoro, 1.5yrs, remote-only): clear
+# seniority/skills/logistics mismatch. Should score well under the 4.0
+# apply threshold (see templates/scores.yml) -> SKIP.
+
+archetype: "AI Platform / LLMOps Engineer"
+
+dimensions:
+  match: 1.5
+  north_star: 2.0
+  comp: 3.0
+  culture: 3.0
+  logistics: 3.5
+
+expected_global: 2.4
+tolerance: 0.5
